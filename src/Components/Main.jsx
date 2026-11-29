@@ -14,8 +14,7 @@ const Main = () => {
           <h1>Hi, I'm Subhas</h1>
           <h4>Full Stack Web Developer</h4>
           <p>
-            I build modern, responsive web applications using React.js,
-            Express.js, Spring-Boot, Java, Node.js and modern tools.
+            I craft modern, responsive, and scalable web applications using React.js, Node.js, Express.js, MongoDB, and Python. Passionate about AI and Agentic AI, I transform ideas into intelligent, user-focused digital experiences.
           </p>
 
           <a href="/Resume.pdf" download className="resumeBtn">
